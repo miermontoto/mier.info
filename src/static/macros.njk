@@ -33,7 +33,8 @@ eleventyImport:
             {% if link.tech %}
                 {{ renderIcon(link.tech) }}
             {% elif link.misc %}
-                {{ renderIcon(link.misc, from='misc') }}
+                {# los iconos misc son glifos negros: se invierten como en el resto del sitio #}
+                {{ renderIcon(link.misc, true, from='misc') }}
             {% elif link.icon %}
                 {{ link.icon | safe }}
             {% endif %}

@@ -188,8 +188,8 @@ table td:nth-child(2) input
 .util-container
 	// text-align: center
 
-// zona de drop, compartida por base64 e img (ambas usan el mismo id)
-#img-drop
+// zona de drop, compartida por base64 e img (ambas usan el mismo id) y xfa
+#img-drop, #xfa-drop
 	border: 2px dashed colors.$light
 	border-radius: 0
 	padding: 15px
@@ -198,7 +198,7 @@ table td:nth-child(2) input
 	background: rgba(colors.$light, 0.05)
 	user-select: none
 
-	&:hover
+	&:hover, &.dragover
 		border-color: colors.$correct
 		background: rgba(colors.$correct, 0.1)
 		box-shadow: 0 2px 8px rgba(0, 223, 11, 0.1)
@@ -229,7 +229,7 @@ table td:nth-child(2) input
 		opacity: 0.5
 		cursor: not-allowed
 
-#img-download
+#img-download, #xfa-download
 	display: inline-flex
 	align-items: center
 	gap: 8px
@@ -252,6 +252,28 @@ table td:nth-child(2) input
 	border: 1px solid colors.$light
 	border-radius: 0
 	margin: 10px 0
+
+#xfa-drop
+	display: block
+	cursor: pointer
+
+	// el dragleave solo debe dispararse al salir del label, no al pasar sobre el texto
+	span
+		pointer-events: none
+
+	input
+		display: none
+
+#xfa-options
+	margin: 1em
+
+#xfa-status
+	display: block
+	margin-bottom: 1em
+
+	&.error
+		color: colors.$wrong
+		border-color: colors.$wrong
 
 .warning
 	color: #ff9800

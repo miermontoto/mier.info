@@ -143,6 +143,12 @@ $white: hsl(0, 0%, 99%)         # Primary text
 - `mainProjects` - Non-hidden, non-draft, non-featured
 - `otherProjects` - Hidden but not draft
 
+### Webutils
+
+- Each util is `src/content/collections/webutils/<slug>.njk` plus `src/static/js/app/<slug>.js`; the `webutils.njk` layout loads the script by `fileSlug` (as a module) and the `webutils` style.
+- `/webutils/` renders every util's markup and script on one page and does NOT load `webutils.css`: prefix ids per util, lazy-load heavy libraries, and keep anything critical (e.g. print CSS) out of `webutils.sass`.
+- `xfa` loads pinned `pdf-lib` and `pdfjs-dist` from jsdelivr on demand (versions are constants in `xfa.js`). Dynamic XFA is rendered into a shadow-DOM container and saved through the browser's print dialog.
+
 ## Important Notes
 
 - **Changelog versioning**: Commits must follow `XX.y` format to appear in changelog

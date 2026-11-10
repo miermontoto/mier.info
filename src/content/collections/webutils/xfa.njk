@@ -1,0 +1,18 @@
+---
+title: xfa
+desc: 'flatten xfa pdf forms into regular pdfs'
+---
+
+{# el label abre el selector de archivos sin js y sirve de zona de drop #}
+<label id="xfa-drop" for="xfa-input">
+	<span class="info">drop an xfa pdf here or click to select</span>
+	<input type="file" id="xfa-input" accept="application/pdf">
+</label>
+<div id="xfa-options">
+	<input type="checkbox" id="xfa-fields" checked>
+	<label for="xfa-fields">flatten form fields</label>
+</div>
+<span class="output hidden" id="xfa-status"></span>
+<a class="button hidden" id="xfa-download"><img src="/assets/icons/misc/download.svg" class="icon invert" alt="">
+	download</a>
+<span class="button hidden" id="xfa-print">save as pdf</span>

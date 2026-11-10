@@ -4,7 +4,7 @@ desc: heterogeneous data ingestion and processing platform deployed automaticall
 icons: [terraform, aws, kafka, elastic, docker]
 emoji: 🏞️
 links: [
-	{'url': 'https://github.com/miermontoto/tfg/blob/main/main.pdf', 'icon': '📄 ', 'name': 'paper'},
+	{'url': 'https://github.com/miermontoto/tfg/blob/main/main.pdf', 'icon': '📄 ', 'name': 'paper'}
 ]
 img: true
 ---

@@ -6,10 +6,12 @@
         "desktop.png"
     ],
     "duckhunt": [
-        "ipad-1-board-en.png",
-        "ipad-2-inbox-en.png",
-        "ipad-3-task-en.png",
-        "ipad-4-insights-en.png"
+        "01-board.png",
+        "02-triage.png",
+        "03-agents.png",
+        "04-insights.png",
+        "05-widgets.png",
+        "06-sources.png"
     ],
     "epicalendar": [
         "back.webp",
@@ -27,11 +29,12 @@
         "cap.png"
     ],
     "sis": [
-        "sis screenshot (1).png",
-        "sis screenshot (2).png",
-        "sis screenshot (3).png",
-        "sis screenshot (4).png",
-        "sis screenshot (5).png"
+        "01-dashboard.png",
+        "02-rankings.png",
+        "03-charts.png",
+        "04-reports.png",
+        "05-artist.png",
+        "06-insights.png"
     ],
     "speedlify": [
         "main.png"

@@ -44,8 +44,11 @@ a, a:visited
     user-select: none
 
     &:hover
-        animation: animations.$multicolor
         cursor: pointer
+
+        // el multicolor solo si el sistema no pide menos movimiento, como ya hace la nieve
+        @media (prefers-reduced-motion: no-preference)
+            animation: animations.$multicolor
 
     &.disabled:hover
         animation: none
