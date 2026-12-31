@@ -69,7 +69,6 @@ several other inspirations:
 - [crlf.link](https://crlf.link/)
 - [dmaorg / clancy's blog](http://dmaorg.info/)
 - [ramsus' portfolio](https://rsms.me/)
-- [eduardorl's portfolio](https://eduardorl.vercel.app/)
 - [irene mateos' awesome portfolio](https://enerimateos.com/)
 - [Things Of Interest](https://qntm.org/)
 - [nothing](https://es.nothing.tech/)

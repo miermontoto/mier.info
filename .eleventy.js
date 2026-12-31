@@ -38,6 +38,7 @@ module.exports = async function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("./src/static/js"); // css is compiled by sass
   eleventyConfig.addPassthroughCopy("./assets"); // solo favicon, todo lo demás desde r2
   eleventyConfig.addPassthroughCopy("./src/content/data/*.json"); // solo json de contenido
+  eleventyConfig.addPassthroughCopy("./src/content/collections/quizzes/*.data.json"); // masters de quizzes
 
   eleventyConfig.setQuietMode(true); // suppresses the "Writing" log message
   eleventyConfig.setDataFileSuffixes([".data", ""]);

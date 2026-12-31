@@ -6,12 +6,12 @@
         "desktop.png"
     ],
     "duckhunt": [
-        "01-board.png",
-        "02-triage.png",
-        "03-agents.png",
-        "04-insights.png",
-        "05-widgets.png",
-        "06-sources.png"
+        "01-triage.png",
+        "02-agents.png",
+        "03-atlas.png",
+        "04-board.png",
+        "05-insights.png",
+        "06-widgets.png"
     ],
     "epicalendar": [
         "back.webp",

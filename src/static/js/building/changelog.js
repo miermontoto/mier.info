@@ -19,11 +19,12 @@ const checkCurrent = (data, pkg) => {
 }
 
 
-const processTitle = (title) => {
+const processTitle = ({ title, url }) => {
 	let content = `<span class="title">`
 
 	const parts = title.split(': ')
-	content += parts[0].replace(' RTW', '')
+	const name = parts[0].replace(' RTW', '')
+	content += url ? `<a href="${url}" target="_blank" rel="noopener noreferrer">${name}</a>` : name
 
 	if (parts.length > 1) {
 		content += `<span class="subtitle"> ${parts.slice(1).join(': ')}</span>`
@@ -85,7 +86,7 @@ const buildChangelog = (data, pkg) => {
 		const shortHash = d.hash.substring(0, 7)
 		content += `<div class="changelog-entry">`
 		content += `<div class="entry-header">`
-		content += processTitle(d.title)
+		content += processTitle(d)
 		content += `<a class="entry-date" href="https://github.com/miermontoto/mier.info/commit/${d.hash}" target="_blank" rel="noopener noreferrer" data-hash="${shortHash}">${d.date}</a>`
 		content += `</div>`
 		if (d.message) content += `<div class="entry-message">${d.message.replace(/\n/g, '<br>')}</div>`

@@ -8,30 +8,18 @@ icons: [markdown, github]
 lang: es
 emoji: 📚
 buttons:
-  [
-    {
-      "url": "https://url.mier.info/backup",
-      "icon": "drive",
-      "text": "drive",
-    },
-  ]
+  [{ "url": "https://url.mier.info/backup", "icon": "drive", "text": "drive" }]
 ---
 
 {% addStyle 'backup' %}
 
 ## Resumen
 
-backup es una colección de repositorios de todas las asignaturas de la carrera de Ingeniería Informática en Tecnologías de la Información (GIITIN) en la Escuela Politécnica de Ingeniería de Gijón (EPI Gijón).
+`backup` es una colección de repositorios de todas las asignaturas de la carrera de Ingeniería Informática en Tecnologías de la Información (GIITIN) en la Escuela Politécnica de Ingeniería de Gijón (EPI Gijón).
 
 - los repositorios son una colección de recursos y ejercicios recolectados durante mi paso por la carrera. están ordenados por año y semestre.
 - dependiendo del año y de la asignatura, se tiene más o menos información. cuanto más antiguo, más probabilidad hay de que falten archivos, prácticas y demás.
 - los apuntes pertenecen a un [repositorio separado](https://github.com/miermontoto/notes).
-
-### Backup Carrera
-
-el repositorio es una especie de continuación al conocido "Backup", que contiene mucha información y exámenes de otros años recopilados por ex-estudiantes de la carrera.
-
-[**Acceder**](https://url.mier.info/backup)
 
 ## Descarga
 
@@ -39,6 +27,29 @@ para descargar un repositorio, se puede clonar de forma individual o descargar e
 
 para descargar todos los repositorios, usar el siguiente comando en una terminal con `git`:
 `git clone https://github.com/miermontoto/backup --recurse-submodules`
+
+
+## Atribución
+
+los recursos de este repositorio no son exclusivamente míos. se incluye material de:
+
+- [@alexZeLoCO](https://github.com/alexZeLoCO)
+- [@monperdiguer](https://github.com/monperdiguer)
+- [@Manzano99](https://github.com/Manzano99)
+
+y muchos otros estudiantes de la carrera que han compartido su contenido.
+
+### Backup Carrera
+
+el repositorio es una especie de continuación de otro "Backup", que contiene mucha información y exámenes de otros años recopilados por ex-estudiantes de la carrera.
+
+[**Acceder**](https://url.mier.info/backup)
+
+## Contribución
+
+si quieres contribuir a este repositorio, puedes abrir un pull request con tus cambios, o [comunicarte directamente conmigo](mailto:mier@mier.info) para incluir más material a mayor escala.
+si encuentras algún problema en el material existente, puedes abrir un issue en el repositorio.
+los repositorios de proyectos o trabajos están archivados y no aceptan contribuciones.
 
 <br> <hr>
 
@@ -65,8 +76,8 @@ para descargar todos los repositorios, usar el siguiente comando en una terminal
 - [Estadística](https://github.com/miermontoto/Estadistica) _(PAs corregidas, PL completas)_
 - [Fundamentos de Computadores y Redes](https://github.com/miermontoto/FCR) _(mucha info sobre PL, exámenes parciales propios)_
   - [HackingForce](https://github.com/miermontoto/HackingForce), trabajo final.
+- [Metodología de la Programación](https://github.com/miermontoto/MP) _(material de [@monperdiguer](https://github.com/monperdiguer))_
 - <span class="unavailable">Autómatas y Matemáticas Discretas <i>(no disponible)</i></span>
-- <span class="unavailable">Metodología de la Programación <i>(no disponible)</i></span>
 - <span class="unavailable">Ondas y Electromagnetismo <i>(no disponible)</i></span>
 
 ## y2t1
@@ -127,6 +138,7 @@ para descargar todos los repositorios, usar el siguiente comando en una terminal
 - [Proyectos](https://github.com/miermontoto/Proyectos)
 - [Pruebas y Despliegue de Software](https://github.com/miermontoto/Pruebas)
 - [Trabajo Fin de Grado](https://github.com/miermontoto/tfg)
+- [Informática Móvil](https://github.com/miermontoto/Moviles)
 
 </div>
 

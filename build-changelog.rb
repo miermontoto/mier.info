@@ -2,7 +2,7 @@
 # frozen_string_literal: true
 
 class Commit
-	attr_accessor :message, :date, :version, :title, :hash, :author, :body
+	attr_accessor :message, :date, :version, :title, :hash, :author, :body, :url
 
 	def to_json(*a)
 		{
@@ -10,7 +10,8 @@ class Commit
 			"message" => message,
 			"date" => date,
 			"hash" => hash,
-			"version" => version
+			"version" => version,
+			"url" => url
 		}.to_json(*a)
 	end
 end
@@ -39,9 +40,25 @@ end
 
 require 'json'
 require 'time'
+require 'open-uri'
 
 $DELIM = "¿¿¡¡"
 $ALLOWED_AUTHORS = ["miermontoto", "Juan Mier"]
+$DEPLOYMENTS_PATH = "src/content/data/deployments.json"
+$CHECKS_API = "https://api.github.com/repos/miermontoto/mier.info/commits/%s/check-runs"
+$DEPLOYMENT_URL = %r{https://\h{8}\.mier-info\.pages\.dev}
+$CHECKS_TIMEOUT = 3
+
+# obtiene la url del último despliegue correcto a partir de los checks del commit
+def fetch_deployment(hash)
+	response = URI(format($CHECKS_API, hash)).open(open_timeout: $CHECKS_TIMEOUT, read_timeout: $CHECKS_TIMEOUT).read
+	JSON.parse(response)["check_runs"]
+		.select { |check| check["conclusion"] == "success" }
+		.filter_map { |check| check.dig("output", "summary")&.slice($DEPLOYMENT_URL) }.first
+rescue StandardError => e
+	log("couldn't fetch deployment for #{hash[0, 7]}: #{e.message}")
+	nil
+end
 
 start = Time.now
 
@@ -116,6 +133,12 @@ raw.split($DELIM).each do |line|
 
 	commits << commit
 end
+
+# link each version to its deployment, resolving only the ones not yet stored
+deployments = JSON.parse(File.read($DEPLOYMENTS_PATH))
+resolved = commits.map(&:hash).reject { |hash| deployments.key?(hash) }.to_h { |hash| [hash, fetch_deployment(hash)] }.compact
+File.write($DEPLOYMENTS_PATH, JSON.pretty_generate(resolved.merge(deployments)) + "\n") unless resolved.empty?
+commits.each { |commit| commit.url = deployments[commit.hash] || resolved[commit.hash] }
 
 # output json to file
 File.open("src/content/data/changelog.json", "w") do |f|

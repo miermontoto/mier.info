@@ -2,6 +2,7 @@
 title: fantasy
 desc: terminal scraper for spanish football fantasy league.
 emoji: ⚽
+minor: true
 links: [
   {
     name: "v1",

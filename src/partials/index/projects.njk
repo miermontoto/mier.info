@@ -45,6 +45,7 @@
                         <div class="project-tech">{{ macros.renderIcons(project.data.icons) }}</div>
                     </div>
                     <div class="project-desc">{{ project.data.desc | safe }}</div>
+                    <div class="project-links">{{ macros.renderLinks(project) }}</div>
                 </article>
             {% endfor %}
         </div>

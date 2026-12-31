@@ -96,6 +96,8 @@ assets/                # Static assets (uploaded to R2 during build)
 - Supports channels: alpha, beta, RC, RTW (default)
 - Processes markdown code blocks and sanitizes HTML
 - Outputs to `src/content/data/changelog.json`
+- `src/content/data/deployments.json` (committed) maps commit hash → live URL of that version. Missing hashes are resolved from GitHub's check runs on each run; commit the updated file
+- Versions without an original Cloudflare deployment were rebuilt from git and published as `mier-info` preview branches (`v23-7.mier-info.pages.dev`): don't delete those previews
 
 **Asset Management**:
 - Sass compiles to `_site/static/css`
